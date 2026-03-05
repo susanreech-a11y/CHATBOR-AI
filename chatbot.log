@@ -1,0 +1,697 @@
+2026-03-03 09:31:16,333 - INFO - Tkinter root window created successfully
+2026-03-03 09:31:16,375 - INFO - GUI components initialized successfully
+2026-03-03 09:31:16,375 - INFO - Starting LocalChat application
+2026-03-03 09:31:16,495 - INFO - OpenAI client initialized successfully
+2026-03-03 09:31:16,495 - INFO - Entering main event loop
+2026-03-03 09:31:35,930 - INFO - User message sent: hi...
+2026-03-03 09:31:35,938 - INFO - Starting API request in background thread
+2026-03-03 09:31:35,938 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 09:31:36,896 - INFO - Retrying request to /chat/completions in 0.445899 seconds
+2026-03-03 09:31:37,828 - INFO - Retrying request to /chat/completions in 0.783689 seconds
+2026-03-03 09:31:39,085 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-03 09:31:39,086 - ERROR - Connection error: Connection error.
+2026-03-03 09:35:37,892 - INFO - Tkinter root window created successfully
+2026-03-03 09:35:37,926 - INFO - GUI components initialized successfully
+2026-03-03 09:35:37,926 - INFO - Starting LocalChat application
+2026-03-03 09:35:37,984 - INFO - OpenAI client initialized successfully
+2026-03-03 09:35:37,984 - INFO - Entering main event loop
+2026-03-03 09:35:42,197 - INFO - User message sent: hi...
+2026-03-03 09:35:42,201 - INFO - Starting API request in background thread
+2026-03-03 09:35:42,202 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 09:35:43,997 - INFO - Retrying request to /chat/completions in 0.473543 seconds
+2026-03-03 09:35:45,320 - INFO - Retrying request to /chat/completions in 0.847125 seconds
+2026-03-03 09:35:46,901 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-03 09:35:46,901 - ERROR - Connection error: Connection error.
+2026-03-03 09:40:06,999 - INFO - Tkinter root window created successfully
+2026-03-03 09:40:07,037 - INFO - GUI components initialized successfully
+2026-03-03 09:40:07,038 - INFO - Starting LocalChat application
+2026-03-03 09:40:07,095 - INFO - OpenAI client initialized successfully
+2026-03-03 09:40:07,096 - INFO - Entering main event loop
+2026-03-03 09:40:11,130 - INFO - User message sent: hi...
+2026-03-03 09:40:11,134 - INFO - Starting API request in background thread
+2026-03-03 09:40:11,134 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 09:40:11,984 - INFO - Retrying request to /chat/completions in 0.412937 seconds
+2026-03-03 09:40:12,625 - INFO - Retrying request to /chat/completions in 0.951662 seconds
+2026-03-03 09:40:13,803 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-03 09:40:13,803 - ERROR - Connection error: Connection error.
+2026-03-03 10:07:20,426 - INFO - Tkinter root window created successfully
+2026-03-03 10:07:20,462 - INFO - GUI components initialized successfully
+2026-03-03 10:07:20,462 - INFO - Starting LocalChat application
+2026-03-03 10:07:20,532 - INFO - OpenAI client initialized successfully
+2026-03-03 10:07:20,533 - INFO - Entering main event loop
+2026-03-03 10:07:23,599 - INFO - User message sent: hi...
+2026-03-03 10:07:23,602 - INFO - Starting API request in background thread
+2026-03-03 10:07:23,603 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 10:07:24,397 - INFO - Retrying request to /chat/completions in 0.435716 seconds
+2026-03-03 10:07:24,995 - INFO - Retrying request to /chat/completions in 0.777006 seconds
+2026-03-03 10:07:26,189 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-03 10:07:26,190 - ERROR - Connection error: Connection error.
+2026-03-03 10:11:23,526 - INFO - Tkinter root window created successfully
+2026-03-03 10:11:23,555 - INFO - GUI components initialized successfully
+2026-03-03 10:11:23,556 - INFO - Starting LocalChat application
+2026-03-03 10:11:23,610 - INFO - OpenAI client initialized successfully
+2026-03-03 10:11:23,610 - INFO - Entering main event loop
+2026-03-03 10:11:28,281 - INFO - User message sent: hi...
+2026-03-03 10:11:28,285 - INFO - Starting API request in background thread
+2026-03-03 10:11:28,285 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 10:11:29,494 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:11:29,497 - INFO - Retrying request to /chat/completions in 0.425504 seconds
+2026-03-03 10:11:31,005 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:11:31,007 - INFO - Retrying request to /chat/completions in 0.876340 seconds
+2026-03-03 10:11:32,963 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:11:32,966 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-03 10:11:32,966 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-03 10:14:56,198 - INFO - Tkinter root window created successfully
+2026-03-03 10:14:56,241 - INFO - GUI components initialized successfully
+2026-03-03 10:14:56,242 - INFO - Starting LocalChat application
+2026-03-03 10:14:56,340 - INFO - OpenAI client initialized successfully
+2026-03-03 10:14:56,341 - INFO - Entering main event loop
+2026-03-03 10:14:58,791 - INFO - User message sent: hi...
+2026-03-03 10:14:58,794 - INFO - Starting API request in background thread
+2026-03-03 10:14:58,794 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 10:15:00,049 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:15:00,051 - INFO - Retrying request to /chat/completions in 0.467761 seconds
+2026-03-03 10:15:01,746 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:15:01,748 - INFO - Retrying request to /chat/completions in 0.872099 seconds
+2026-03-03 10:15:03,031 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:15:03,033 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-03 10:15:03,033 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-03 10:15:40,763 - INFO - Application closed normally
+2026-03-03 10:51:58,051 - INFO - Tkinter root window created successfully
+2026-03-03 10:51:58,091 - INFO - GUI components initialized successfully
+2026-03-03 10:51:58,091 - INFO - Starting LocalChat application
+2026-03-03 10:51:58,164 - INFO - OpenAI client initialized successfully
+2026-03-03 10:51:58,164 - INFO - Entering main event loop
+2026-03-03 10:52:01,484 - INFO - User message sent: hi...
+2026-03-03 10:52:01,487 - INFO - Starting API request in background thread
+2026-03-03 10:52:01,488 - INFO - Sending request to OpenAI with 2 messages
+2026-03-03 10:52:04,778 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:52:04,780 - INFO - Retrying request to /chat/completions in 0.419902 seconds
+2026-03-03 10:52:06,415 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:52:06,416 - INFO - Retrying request to /chat/completions in 0.850527 seconds
+2026-03-03 10:52:08,274 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-03 10:52:08,276 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-03 10:52:08,276 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-03 10:54:00,238 - INFO - Application closed normally
+2026-03-04 10:40:13,702 - INFO - Tkinter root window created successfully
+2026-03-04 10:40:13,757 - INFO - GUI components initialized successfully
+2026-03-04 10:40:13,757 - INFO - Starting LocalChat application
+2026-03-04 10:40:13,876 - INFO - OpenAI client initialized successfully
+2026-03-04 10:40:13,876 - INFO - Entering main event loop
+2026-03-04 10:40:17,051 - INFO - User message sent: hi...
+2026-03-04 10:40:17,054 - INFO - Starting API request in background thread
+2026-03-04 10:40:17,054 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 10:40:19,112 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:40:19,114 - INFO - Retrying request to /chat/completions in 0.385906 seconds
+2026-03-04 10:40:20,848 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:40:20,849 - INFO - Retrying request to /chat/completions in 0.797482 seconds
+2026-03-04 10:40:22,772 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:40:22,774 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-04 10:40:22,775 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-04 10:40:40,879 - INFO - Application closed normally
+2026-03-04 10:58:28,689 - INFO - Tkinter root window created successfully
+2026-03-04 10:58:28,731 - INFO - GUI components initialized successfully
+2026-03-04 10:58:28,731 - INFO - Starting LocalChat application
+2026-03-04 10:58:28,790 - INFO - OpenAI client initialized successfully
+2026-03-04 10:58:28,790 - INFO - Entering main event loop
+2026-03-04 10:58:32,764 - INFO - User message sent: hi...
+2026-03-04 10:58:32,767 - INFO - Starting API request in background thread
+2026-03-04 10:58:32,768 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 10:58:35,006 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:58:35,008 - INFO - Retrying request to /chat/completions in 0.477976 seconds
+2026-03-04 10:58:35,929 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:58:35,931 - INFO - Retrying request to /chat/completions in 0.767401 seconds
+2026-03-04 10:58:37,253 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 10:58:37,256 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-04 10:58:37,256 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-04 10:58:47,815 - INFO - Application closed normally
+2026-03-04 11:09:54,506 - INFO - Tkinter root window created successfully
+2026-03-04 11:09:54,553 - INFO - GUI components initialized successfully
+2026-03-04 11:09:54,554 - INFO - Starting LocalChat application
+2026-03-04 11:09:54,649 - INFO - OpenAI client initialized successfully
+2026-03-04 11:09:54,650 - INFO - Entering main event loop
+2026-03-04 11:09:57,651 - INFO - User message sent: 2 characters
+2026-03-04 11:09:57,654 - INFO - Starting API request in background thread
+2026-03-04 11:09:57,654 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 11:09:59,550 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:09:59,552 - INFO - Retrying request to /chat/completions in 0.463045 seconds
+2026-03-04 11:10:00,578 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:10:00,579 - INFO - Retrying request to /chat/completions in 0.912550 seconds
+2026-03-04 11:10:02,024 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:10:02,027 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-04 11:10:02,027 - ERROR - Rate limit error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-04 11:14:32,163 - INFO - Tkinter root window created successfully
+2026-03-04 11:14:32,200 - INFO - GUI components initialized successfully
+2026-03-04 11:14:32,200 - INFO - Starting LocalChat application
+2026-03-04 11:14:32,263 - INFO - OpenAI client initialized successfully
+2026-03-04 11:14:32,263 - INFO - Entering main event loop
+2026-03-04 11:14:34,645 - INFO - User message sent: 2 characters
+2026-03-04 11:14:34,648 - INFO - Starting API request in background thread
+2026-03-04 11:14:34,649 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 11:14:36,749 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:14:36,750 - INFO - Retrying request to /chat/completions in 0.483348 seconds
+2026-03-04 11:14:37,873 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:14:37,874 - INFO - Retrying request to /chat/completions in 0.980591 seconds
+2026-03-04 11:14:39,426 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-04 11:14:39,428 - ERROR - Rate limit exceeded: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Please wait a moment and try again.
+2026-03-04 11:14:39,429 - ERROR - API error in _fetch_response: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-03-04 11:14:39,445 - ERROR - Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 228, in _fetch_response
+    reply = call_openai()
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 128, in call_openai
+    response = client.chat.completions.create(
+        model=MODEL,
+        messages=messages,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+
+2026-03-04 11:14:55,757 - INFO - Application closed normally
+2026-03-04 11:31:11,874 - INFO - Tkinter root window created successfully
+2026-03-04 11:31:11,916 - INFO - GUI components initialized successfully
+2026-03-04 11:31:11,917 - INFO - Starting LocalChat application
+2026-03-04 11:31:11,985 - INFO - OpenAI client initialized successfully
+2026-03-04 11:31:11,985 - INFO - Entering main event loop
+2026-03-04 11:31:14,258 - INFO - User message sent: 2 characters
+2026-03-04 11:31:14,261 - INFO - Starting API request in background thread
+2026-03-04 11:31:14,262 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 11:31:17,085 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 11:31:17,121 - INFO - Successfully received response from OpenAI
+2026-03-04 11:31:17,122 - INFO - Response successfully processed and displayed
+2026-03-04 11:31:53,849 - INFO - Application closed normally
+2026-03-04 11:50:31,690 - WARNING - speech_recognition not installed. Voice input disabled.
+2026-03-04 11:50:31,690 - WARNING - gTTS not installed. Voice output disabled.
+2026-03-04 11:50:31,927 - INFO - Tkinter root window created successfully
+2026-03-04 11:50:31,963 - INFO - GUI components initialized successfully
+2026-03-04 11:50:31,963 - INFO - Starting LocalChat application
+2026-03-04 11:50:32,024 - INFO - OpenAI client initialized successfully
+2026-03-04 11:50:32,024 - INFO - Entering main event loop
+2026-03-04 11:50:41,941 - INFO - User message sent: 2 characters
+2026-03-04 11:50:41,944 - INFO - Starting API request in background thread
+2026-03-04 11:50:41,944 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 11:50:44,444 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 11:50:44,479 - INFO - Successfully received response from OpenAI
+2026-03-04 11:50:44,480 - INFO - Response successfully processed and displayed
+2026-03-04 11:50:56,797 - INFO - Application closed normally
+2026-03-04 12:27:29,837 - WARNING - speech_recognition not installed. Voice input disabled.
+2026-03-04 12:27:30,127 - INFO - Tkinter root window created successfully
+2026-03-04 12:27:30,166 - INFO - GUI components initialized successfully
+2026-03-04 12:27:30,166 - INFO - Starting LocalChat application
+2026-03-04 12:27:30,222 - INFO - OpenAI client initialized successfully
+2026-03-04 12:27:30,222 - INFO - Entering main event loop
+2026-03-04 12:27:42,975 - INFO - Auto-speak enabled
+2026-03-04 12:33:46,567 - INFO - Application closed normally
+2026-03-04 12:33:51,851 - WARNING - speech_recognition not installed. Voice input disabled.
+2026-03-04 12:33:52,070 - INFO - Tkinter root window created successfully
+2026-03-04 12:33:52,116 - INFO - GUI components initialized successfully
+2026-03-04 12:33:52,116 - INFO - Starting LocalChat application
+2026-03-04 12:33:52,177 - INFO - OpenAI client initialized successfully
+2026-03-04 12:33:52,177 - INFO - Entering main event loop
+2026-03-04 12:33:57,371 - INFO - Application closed normally
+2026-03-04 12:43:41,911 - INFO - Tkinter root window created successfully
+2026-03-04 12:43:41,956 - INFO - GUI components initialized successfully
+2026-03-04 12:43:41,957 - INFO - Starting LocalChat application
+2026-03-04 12:43:42,016 - INFO - OpenAI client initialized successfully
+2026-03-04 12:43:42,016 - INFO - Entering main event loop
+2026-03-04 12:43:45,391 - INFO - Entered voice mode
+2026-03-04 12:43:45,795 - INFO - Listening for audio...
+2026-03-04 12:43:53,898 - INFO - Audio captured, transcribing...
+2026-03-04 12:43:56,167 - WARNING - Could not understand audio. Please try again.
+2026-03-04 12:43:58,173 - INFO - Exited voice mode
+2026-03-04 12:44:03,486 - INFO - Entered voice mode
+2026-03-04 12:44:03,841 - INFO - Listening for audio...
+2026-03-04 12:44:08,436 - INFO - Audio captured, transcribing...
+2026-03-04 12:44:09,466 - WARNING - Could not understand audio. Please try again.
+2026-03-04 12:44:11,468 - INFO - Exited voice mode
+2026-03-04 12:44:19,206 - INFO - Entered voice mode
+2026-03-04 12:44:19,525 - INFO - Listening for audio...
+2026-03-04 12:44:25,693 - INFO - Audio captured, transcribing...
+2026-03-04 12:44:28,095 - WARNING - Could not understand audio. Please try again.
+2026-03-04 12:44:30,099 - INFO - Exited voice mode
+2026-03-04 12:44:34,589 - INFO - User message sent: 2 characters
+2026-03-04 12:44:34,592 - INFO - Starting API request in background thread
+2026-03-04 12:44:34,592 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 12:44:36,610 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 12:44:36,648 - INFO - Successfully received response from OpenAI
+2026-03-04 12:44:36,649 - INFO - Response successfully processed and displayed
+2026-03-04 12:44:47,743 - INFO - User message sent: 24 characters
+2026-03-04 12:44:47,745 - INFO - Starting API request in background thread
+2026-03-04 12:44:47,746 - INFO - Sending request to OpenAI with 4 messages
+2026-03-04 12:44:50,421 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 12:44:50,424 - INFO - Successfully received response from OpenAI
+2026-03-04 12:44:50,425 - INFO - Response successfully processed and displayed
+2026-03-04 12:46:40,031 - INFO - Application closed normally
+2026-03-04 12:46:58,809 - INFO - Tkinter root window created successfully
+2026-03-04 12:46:58,868 - INFO - GUI components initialized successfully
+2026-03-04 12:46:58,868 - INFO - Starting LocalChat application
+2026-03-04 12:46:58,942 - INFO - OpenAI client initialized successfully
+2026-03-04 12:46:58,942 - INFO - Entering main event loop
+2026-03-04 12:47:01,023 - INFO - Entered voice mode
+2026-03-04 12:47:01,396 - INFO - Listening for audio...
+2026-03-04 12:47:02,580 - INFO - Exited voice mode
+2026-03-04 12:47:02,580 - INFO - Voice mode cancelled by user
+2026-03-04 12:47:07,108 - INFO - Audio captured, transcribing...
+2026-03-04 12:47:08,558 - WARNING - Could not understand audio. Please try again.
+2026-03-04 12:50:21,183 - INFO - Application closed normally
+2026-03-04 12:51:21,859 - INFO - ALSA error handler suppressed
+2026-03-04 12:51:22,141 - INFO - Tkinter root window created successfully
+2026-03-04 12:51:22,198 - INFO - GUI components initialized successfully
+2026-03-04 12:51:22,199 - INFO - Starting LocalChat application
+2026-03-04 12:51:22,276 - INFO - OpenAI client initialized successfully
+2026-03-04 12:51:22,276 - INFO - Entering main event loop
+2026-03-04 12:51:28,960 - INFO - Entered voice mode
+2026-03-04 12:51:38,600 - INFO - ALSA error handler suppressed
+2026-03-04 12:51:38,891 - INFO - Tkinter root window created successfully
+2026-03-04 12:51:38,933 - INFO - GUI components initialized successfully
+2026-03-04 12:51:38,933 - INFO - Starting LocalChat application
+2026-03-04 12:51:38,986 - INFO - OpenAI client initialized successfully
+2026-03-04 12:51:38,986 - INFO - Entering main event loop
+2026-03-04 12:51:41,869 - INFO - Entered voice mode
+2026-03-04 12:58:02,416 - INFO - ALSA error handler suppressed
+2026-03-04 12:58:02,562 - INFO - Tkinter root window created successfully
+2026-03-04 12:58:02,582 - INFO - GUI components initialized successfully
+2026-03-04 12:58:02,582 - INFO - Starting LocalChat application
+2026-03-04 12:58:02,630 - INFO - OpenAI client initialized successfully
+2026-03-04 12:58:02,630 - INFO - Entering main event loop
+2026-03-04 12:58:05,626 - INFO - Entered voice mode
+2026-03-04 12:58:36,691 - INFO - ALSA error handler suppressed
+2026-03-04 12:58:36,809 - INFO - Tkinter root window created successfully
+2026-03-04 12:58:36,829 - INFO - GUI components initialized successfully
+2026-03-04 12:58:36,829 - INFO - Starting LocalChat application
+2026-03-04 12:58:36,864 - INFO - OpenAI client initialized successfully
+2026-03-04 12:58:36,864 - INFO - Entering main event loop
+2026-03-04 12:58:39,002 - INFO - Entered voice mode
+2026-03-04 13:01:17,671 - INFO - ALSA error handler suppressed
+2026-03-04 13:01:17,787 - INFO - Tkinter root window created successfully
+2026-03-04 13:01:17,805 - INFO - GUI components initialized successfully
+2026-03-04 13:01:17,805 - INFO - Starting LocalChat application
+2026-03-04 13:01:17,836 - INFO - OpenAI client initialized successfully
+2026-03-04 13:01:17,836 - INFO - Entering main event loop
+2026-03-04 13:01:21,526 - INFO - Entered voice mode
+2026-03-04 13:01:21,762 - INFO - Listening for audio...
+2026-03-04 13:01:23,533 - INFO - Audio captured, transcribing...
+2026-03-04 13:01:29,479 - INFO - Exited voice mode
+2026-03-04 13:01:29,479 - INFO - Voice mode cancelled by user
+2026-03-04 13:01:31,929 - INFO - Entered voice mode
+2026-03-04 13:01:32,145 - INFO - Listening for audio...
+2026-03-04 13:01:34,171 - INFO - Audio captured, transcribing...
+2026-03-04 13:01:35,254 - WARNING - Could not understand audio. Please try again.
+2026-03-04 13:01:37,260 - INFO - Exited voice mode
+2026-03-04 13:01:41,070 - INFO - Entered voice mode
+2026-03-04 13:01:41,205 - INFO - Listening for audio...
+2026-03-04 13:01:44,471 - INFO - Audio captured, transcribing...
+2026-03-04 13:01:53,021 - WARNING - Could not understand audio. Please try again.
+2026-03-04 13:01:53,023 - INFO - Transcribed: 3 characters
+2026-03-04 13:01:53,530 - INFO - User message sent: 3 characters
+2026-03-04 13:01:53,535 - INFO - Starting API request in background thread
+2026-03-04 13:01:53,535 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 13:01:55,026 - INFO - Exited voice mode
+2026-03-04 13:01:56,587 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:01:56,622 - INFO - Successfully received response from OpenAI
+2026-03-04 13:01:56,622 - INFO - Response successfully processed and displayed
+2026-03-04 13:02:16,641 - INFO - Application closed normally
+2026-03-04 13:15:39,415 - INFO - ALSA error handler suppressed
+2026-03-04 13:15:39,670 - INFO - Tkinter root window created successfully
+2026-03-04 13:15:39,703 - INFO - GUI components initialized successfully
+2026-03-04 13:15:39,703 - INFO - Starting LocalChat application
+2026-03-04 13:15:39,773 - INFO - OpenAI client initialized successfully
+2026-03-04 13:15:39,773 - INFO - Entering main event loop
+2026-03-04 13:15:43,855 - INFO - Entered voice mode
+2026-03-04 13:15:44,119 - INFO - Listening for audio...
+2026-03-04 13:15:46,027 - INFO - Audio captured, transcribing...
+2026-03-04 13:15:47,228 - INFO - Transcribed: 11 characters
+2026-03-04 13:15:47,734 - INFO - User message sent: 11 characters
+2026-03-04 13:15:47,738 - INFO - Starting API request in background thread
+2026-03-04 13:15:47,739 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 13:15:50,768 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:15:50,804 - INFO - Successfully received response from OpenAI
+2026-03-04 13:15:50,805 - INFO - Response successfully processed and displayed
+2026-03-04 13:15:50,815 - INFO - Generating speech with pyttsx3...
+2026-03-04 13:15:53,557 - INFO - TTS playback completed.
+2026-03-04 13:15:53,559 - INFO - Exited voice mode
+2026-03-04 13:16:16,534 - INFO - Application closed normally
+2026-03-04 13:18:16,083 - INFO - ALSA error handler suppressed
+2026-03-04 13:18:16,298 - INFO - Tkinter root window created successfully
+2026-03-04 13:18:16,329 - INFO - GUI components initialized successfully
+2026-03-04 13:18:16,330 - INFO - Starting LocalChat application
+2026-03-04 13:18:16,385 - INFO - OpenAI client initialized successfully
+2026-03-04 13:18:16,385 - INFO - Entering main event loop
+2026-03-04 13:18:32,466 - INFO - Entered voice mode
+2026-03-04 13:18:32,832 - INFO - Listening for audio...
+2026-03-04 13:18:36,142 - INFO - Audio captured, transcribing...
+2026-03-04 13:18:37,517 - INFO - Transcribed: 13 characters
+2026-03-04 13:18:38,024 - INFO - User message sent: 13 characters
+2026-03-04 13:18:38,028 - INFO - Starting API request in background thread
+2026-03-04 13:18:38,029 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 13:18:40,832 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:18:40,871 - INFO - Successfully received response from OpenAI
+2026-03-04 13:18:40,873 - INFO - Response successfully processed and displayed
+2026-03-04 13:18:40,886 - INFO - Generating speech with pyttsx3...
+2026-03-04 13:18:44,577 - INFO - TTS playback completed.
+2026-03-04 13:18:44,579 - INFO - Exited voice mode
+2026-03-04 13:20:55,401 - INFO - Application closed normally
+2026-03-04 13:29:18,276 - INFO - ALSA error handler suppressed
+2026-03-04 13:29:18,505 - INFO - Tkinter root window created successfully
+2026-03-04 13:29:18,541 - INFO - GUI components initialized successfully
+2026-03-04 13:29:18,542 - INFO - Starting LocalChat application
+2026-03-04 13:29:18,603 - INFO - OpenAI client initialized successfully
+2026-03-04 13:29:18,603 - INFO - Entering main event loop
+2026-03-04 13:29:22,076 - INFO - Entered voice mode
+2026-03-04 13:29:22,438 - INFO - Listening for audio...
+2026-03-04 13:29:25,195 - INFO - Audio captured, transcribing...
+2026-03-04 13:29:25,272 - ERROR - Speech recognition error: recognition connection failed: [Errno -3] Temporary failure in name resolution
+2026-03-04 13:29:27,283 - INFO - Exited voice mode
+2026-03-04 13:29:46,495 - INFO - Entered voice mode
+2026-03-04 13:29:46,857 - INFO - Listening for audio...
+2026-03-04 13:29:49,698 - INFO - Audio captured, transcribing...
+2026-03-04 13:29:49,733 - ERROR - Speech recognition error: recognition connection failed: [Errno -2] Name or service not known
+2026-03-04 13:29:51,739 - INFO - Exited voice mode
+2026-03-04 13:29:53,228 - INFO - Entered voice mode
+2026-03-04 13:29:53,569 - INFO - Listening for audio...
+2026-03-04 13:29:56,185 - INFO - Audio captured, transcribing...
+2026-03-04 13:29:56,256 - ERROR - Speech recognition error: recognition connection failed: [Errno -2] Name or service not known
+2026-03-04 13:29:58,262 - INFO - Exited voice mode
+2026-03-04 13:30:00,786 - INFO - Application closed normally
+2026-03-04 13:31:43,628 - INFO - ALSA error handler suppressed
+2026-03-04 13:31:43,847 - INFO - Tkinter root window created successfully
+2026-03-04 13:31:43,882 - INFO - GUI components initialized successfully
+2026-03-04 13:31:43,882 - INFO - Starting LocalChat application
+2026-03-04 13:31:43,938 - INFO - OpenAI client initialized successfully
+2026-03-04 13:31:43,938 - INFO - Entering main event loop
+2026-03-04 13:31:46,562 - INFO - User message sent: 2 characters
+2026-03-04 13:31:46,566 - INFO - Starting API request in background thread
+2026-03-04 13:31:46,566 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 13:31:47,078 - INFO - Retrying request to /chat/completions in 0.486047 seconds
+2026-03-04 13:31:47,576 - INFO - Retrying request to /chat/completions in 0.916437 seconds
+2026-03-04 13:31:48,507 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-04 13:31:48,508 - ERROR - API error in _fetch_response: Connection error.
+2026-03-04 13:31:48,554 - ERROR - Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib64/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1005, in request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 367, in _fetch_response
+    reply = call_openai()
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 170, in call_openai
+    response = client.chat.completions.create(
+        model=MODEL,
+        messages=messages,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1037, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+
+2026-03-04 13:31:54,873 - INFO - Application closed normally
+2026-03-04 13:32:15,256 - INFO - ALSA error handler suppressed
+2026-03-04 13:32:15,528 - INFO - Tkinter root window created successfully
+2026-03-04 13:32:15,567 - INFO - GUI components initialized successfully
+2026-03-04 13:32:15,568 - INFO - Starting LocalChat application
+2026-03-04 13:32:15,621 - INFO - OpenAI client initialized successfully
+2026-03-04 13:32:15,622 - INFO - Entering main event loop
+2026-03-04 13:32:18,717 - INFO - User message sent: 2 characters
+2026-03-04 13:32:18,721 - INFO - Starting API request in background thread
+2026-03-04 13:32:18,722 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 13:32:21,876 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:32:21,907 - INFO - Successfully received response from OpenAI
+2026-03-04 13:32:21,908 - INFO - Response successfully processed and displayed
+2026-03-04 13:32:24,941 - INFO - Entered voice mode
+2026-03-04 13:32:25,333 - INFO - Listening for audio...
+2026-03-04 13:32:31,075 - INFO - Audio captured, transcribing...
+2026-03-04 13:32:33,341 - INFO - Transcribed: 16 characters
+2026-03-04 13:32:33,849 - INFO - User message sent: 16 characters
+2026-03-04 13:32:33,852 - INFO - Starting API request in background thread
+2026-03-04 13:32:33,853 - INFO - Sending request to OpenAI with 4 messages
+2026-03-04 13:32:35,398 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:32:35,401 - INFO - Successfully received response from OpenAI
+2026-03-04 13:32:35,402 - INFO - Response successfully processed and displayed
+2026-03-04 13:32:35,413 - INFO - Generating speech with pyttsx3...
+2026-03-04 13:32:43,464 - INFO - TTS playback completed.
+2026-03-04 13:32:43,467 - INFO - Exited voice mode
+2026-03-04 13:33:03,406 - INFO - Entered voice mode
+2026-03-04 13:33:03,764 - INFO - Listening for audio...
+2026-03-04 13:33:06,820 - INFO - Audio captured, transcribing...
+2026-03-04 13:33:08,668 - INFO - Transcribed: 28 characters
+2026-03-04 13:33:09,172 - INFO - User message sent: 28 characters
+2026-03-04 13:33:09,175 - INFO - Starting API request in background thread
+2026-03-04 13:33:09,175 - INFO - Sending request to OpenAI with 6 messages
+2026-03-04 13:33:14,715 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 13:33:14,718 - INFO - Successfully received response from OpenAI
+2026-03-04 13:33:14,719 - INFO - Response successfully processed and displayed
+2026-03-04 13:33:14,740 - INFO - Generating speech with pyttsx3...
+2026-03-04 13:33:48,741 - INFO - Exited voice mode
+2026-03-04 13:33:48,742 - INFO - Voice mode cancelled by user
+2026-03-04 13:33:55,205 - INFO - TTS playback completed.
+2026-03-04 13:33:55,207 - INFO - Exited voice mode
+2026-03-04 13:34:04,040 - INFO - Application closed normally
+2026-03-04 14:16:07,703 - INFO - ALSA error handler suppressed
+2026-03-04 14:16:07,962 - INFO - Tkinter root window created successfully
+2026-03-04 14:16:08,006 - INFO - GUI components initialized successfully
+2026-03-04 14:16:08,007 - INFO - Starting LocalChat application
+2026-03-04 14:16:08,085 - INFO - OpenAI client initialized successfully
+2026-03-04 14:16:08,085 - INFO - Entering main event loop
+2026-03-04 14:16:14,410 - INFO - User message sent: 2 characters
+2026-03-04 14:16:14,413 - INFO - Starting API request in background thread
+2026-03-04 14:16:14,414 - INFO - Sending request to OpenAI with 2 messages
+2026-03-04 14:16:14,881 - INFO - Retrying request to /chat/completions in 0.490678 seconds
+2026-03-04 14:16:15,376 - INFO - Retrying request to /chat/completions in 0.883136 seconds
+2026-03-04 14:16:16,262 - ERROR - Connection error: Connection error.. Check your internet connection.
+2026-03-04 14:16:16,263 - ERROR - API error in _fetch_response: Connection error.
+2026-03-04 14:16:16,294 - ERROR - Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib64/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1005, in request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 367, in _fetch_response
+    reply = call_openai()
+  File "/home/kollonel/Documents/chatbot ai/main.py", line 170, in call_openai
+    response = client.chat.completions.create(
+        model=MODEL,
+        messages=messages,
+    )
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kollonel/Documents/chatbot ai/.venv/lib64/python3.14/site-packages/openai/_base_client.py", line 1037, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+
+2026-03-04 14:16:35,299 - INFO - User message sent: 2 characters
+2026-03-04 14:16:35,302 - INFO - Starting API request in background thread
+2026-03-04 14:16:35,302 - INFO - Sending request to OpenAI with 3 messages
+2026-03-04 14:16:37,180 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 14:16:37,205 - INFO - Successfully received response from OpenAI
+2026-03-04 14:16:37,206 - INFO - Response successfully processed and displayed
+2026-03-04 14:17:06,761 - INFO - Entered voice mode
+2026-03-04 14:17:07,091 - INFO - Listening for audio...
+2026-03-04 14:17:09,205 - INFO - Audio captured, transcribing...
+2026-03-04 14:17:11,848 - INFO - Transcribed: 11 characters
+2026-03-04 14:17:12,353 - INFO - User message sent: 11 characters
+2026-03-04 14:17:12,355 - INFO - Starting API request in background thread
+2026-03-04 14:17:12,355 - INFO - Sending request to OpenAI with 5 messages
+2026-03-04 14:17:14,701 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 14:17:14,703 - INFO - Successfully received response from OpenAI
+2026-03-04 14:17:14,703 - INFO - Response successfully processed and displayed
+2026-03-04 14:17:14,707 - INFO - Generating speech with pyttsx3...
+2026-03-04 14:17:20,602 - INFO - TTS playback completed.
+2026-03-04 14:17:20,603 - INFO - Exited voice mode
+2026-03-04 14:17:43,899 - INFO - Application closed normally
+2026-03-04 17:18:39,073 - INFO - ==================================================
+2026-03-04 17:18:39,074 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-04 17:18:39,074 - INFO - ==================================================
+2026-03-04 17:18:39,075 - INFO - Documentation available at: http://localhost:8000/docs
+2026-03-04 17:18:39,075 - INFO - ReDoc available at: http://localhost:8000/redoc
+2026-03-04 17:18:39,287 - INFO - OpenAI client initialized successfully
+2026-03-04 17:18:39,287 - INFO - ✓ Chatbot backend ready
+2026-03-04 17:19:22,273 - INFO - ==================================================
+2026-03-04 17:19:22,273 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-04 17:19:22,273 - INFO - ==================================================
+2026-03-04 17:19:22,273 - INFO - Documentation available at: http://localhost:8000/docs
+2026-03-04 17:19:22,274 - INFO - ReDoc available at: http://localhost:8000/redoc
+2026-03-04 17:19:22,348 - INFO - OpenAI client initialized successfully
+2026-03-04 17:19:22,348 - INFO - ✓ Chatbot backend ready
+2026-03-04 17:36:06,552 - INFO - ==================================================
+2026-03-04 17:36:06,566 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-04 17:36:06,566 - INFO - ==================================================
+2026-03-04 17:36:06,566 - INFO - Documentation available at: http://localhost:8000/docs
+2026-03-04 17:36:06,566 - INFO - ReDoc available at: http://localhost:8000/redoc
+2026-03-04 17:36:06,717 - INFO - OpenAI client initialized successfully
+2026-03-04 17:36:06,717 - INFO - ✓ Chatbot backend ready
+2026-03-04 17:41:03,897 - INFO - ==================================================
+2026-03-04 17:41:03,897 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-04 17:41:03,897 - INFO - ==================================================
+2026-03-04 17:41:03,897 - INFO - Documentation available at: http://localhost:8000/docs
+2026-03-04 17:41:03,897 - INFO - ReDoc available at: http://localhost:8000/redoc
+2026-03-04 17:41:04,051 - INFO - OpenAI client initialized successfully
+2026-03-04 17:41:04,051 - INFO - ✓ Chatbot backend ready
+2026-03-05 11:49:38,392 - INFO - ==================================================
+2026-03-05 11:49:38,403 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-05 11:49:38,404 - INFO - ==================================================
+2026-03-05 11:49:38,404 - INFO - Documentation available at: http://localhost:8000/docs
+2026-03-05 11:49:38,405 - INFO - ReDoc available at: http://localhost:8000/redoc
+2026-03-05 11:49:39,822 - INFO - OpenAI client initialized successfully
+2026-03-05 11:49:39,823 - INFO - ✓ Chatbot backend ready
+2026-03-05 12:23:05,674 - INFO - Starting FastAPI AI Chatbot Backend
+2026-03-05 12:23:30,280 - INFO - Starting FastAPI AI Chatbot Backend
